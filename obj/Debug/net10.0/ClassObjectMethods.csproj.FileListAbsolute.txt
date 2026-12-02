@@ -12,3 +12,4 @@ C:\Users\Acer\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\re
 C:\Users\Acer\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.pdb
 C:\Users\Acer\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.genruntimeconfig.cache
 C:\Users\Acer\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ref\ClassObjectMethods.dll
+C:\Users\Acer\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.sourcelink.json
